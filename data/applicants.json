@@ -1,0 +1,52 @@
+[
+    {
+        "id": 1,
+        "name": "hk",
+        "age": 32,
+        "marks_12th": 87,
+        "entrance_score": 88,
+        "department": "CS",
+        "document_status": "Verified",
+        "admission_status": "Not Allocated"
+    },
+    {
+        "id": 2,
+        "name": "hk",
+        "age": 34,
+        "marks_12th": 76,
+        "entrance_score": 67,
+        "department": "CS",
+        "document_status": "Pending",
+        "admission_status": "Not Allocated"
+    },
+    {
+        "id": 3,
+        "name": "harsh",
+        "age": 34,
+        "marks_12th": 87,
+        "entrance_score": 89,
+        "department": "CS",
+        "document_status": "Verified",
+        "admission_status": "Not Allocated"
+    },
+    {
+        "id": 4,
+        "name": "HARSH",
+        "age": 45,
+        "marks_12th": 88,
+        "entrance_score": 89,
+        "department": "CS",
+        "document_status": "Pending",
+        "admission_status": "Not Allocated"
+    },
+    {
+        "id": 5,
+        "name": "RIYA",
+        "age": 25,
+        "marks_12th": 78,
+        "entrance_score": 89,
+        "department": "Mech",
+        "document_status": "Pending",
+        "admission_status": "Not Allocated"
+    }
+]
